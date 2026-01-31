@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the Straw Hat Crew - One Piece Registration</title>
+    <meta name="description"
+        content="Join Luffy's adventure and become part of the Straw Hat crew! Register to set sail on the Grand Line.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background Elements -->
+    <div class="ocean-waves"></div>
+    <div class="clouds"></div>
+    <div class="skull-bg"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="jolly-roger">☠️</div>
+            <h1 class="title">Join the Straw Hat Crew!</h1>
+            <p class="subtitle">Set sail on the Grand Line and find the One Piece!</p>
+        </header>
+
+        <!-- Competition Host Section -->
+        <div class="host-card">
+            <div class="host-badge">Competition Host</div>
+            <div class="host-content">
+                <div class="host-image-container">
+                    <img src="rena_san_2.png" alt="Rena san - Competition Host" class="host-image">
+                    <div class="host-glow"></div>
+                </div>
+                <div class="host-info">
+                    <h2 class="host-name">Rena San</h2>
+                    <p class="host-title">🧪 Chief Scientist & Navigator 🧭</p>
+                    <p class="host-message">"Welcome aboard, future pirates! I've prepared a special challenge to test
+                        if you're worthy of joining our crew. Show me you can tell real treasures from fakes!"</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Registration Form -->
+        <form id="registration-form" class="form-card">
+            <div class="form-group">
+                <label for="pirate-name">
+                    <span class="label-icon">🏴‍☠️</span>
+                    Your Pirate Name
+                </label>
+                <input type="text" id="pirate-name" name="pirate-name" placeholder="Enter your pirate name..." required
+                    autocomplete="off">
+            </div>
+
+            <div class="form-group">
+                <label for="devil-fruit">
+                    <span class="label-icon">🍎</span>
+                    Choose Your Devil Fruit Power
+                </label>
+                <select id="devil-fruit" name="devil-fruit" required>
+                    <option value="">Select your power...</option>
+                    <option value="gomu-gomu">Gomu Gomu no Mi (Rubber)</option>
+                    <option value="mera-mera">Mera Mera no Mi (Fire)</option>
+                    <option value="hie-hie">Hie Hie no Mi (Ice)</option>
+                    <option value="pika-pika">Pika Pika no Mi (Light)</option>
+                    <option value="ope-ope">Ope Ope no Mi (Surgery)</option>
+                    <option value="none">No Devil Fruit (I can swim!)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="wanted-poster">
+                    <span class="label-icon">💰</span>
+                    Your Bounty (in Berries)
+                </label>
+                <input type="number" id="wanted-poster" name="wanted-poster" placeholder="Enter your bounty amount..."
+                    min="0" required>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submit-btn">
+                <span class="btn-text">Set Sail!</span>
+                <span class="btn-icon">⚓</span>
+            </button>
+        </form>
+
+        <!-- Captcha Modal -->
+        <div id="captcha-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Prove You're a True Pirate!</h2>
+                    <p>Complete the challenge to join the crew</p>
+                </div>
+
+                <div class="captcha-container">
+                    <div class="captcha-question" id="captcha-question">
+                        <!-- Dynamic question will be inserted here -->
+                    </div>
+
+                    <div class="captcha-options" id="captcha-options">
+                        <!-- Dynamic options will be inserted here -->
+                    </div>
+                </div>
+
+                <div class="captcha-actions">
+                    <button type="button" class="captcha-btn verify-btn" id="verify-btn">
+                        Verify ✓
+                    </button>
+                    <button type="button" class="captcha-btn cancel-btn" id="cancel-btn">
+                        Cancel ✗
+                    </button>
+                </div>
+
+                <div class="captcha-result" id="captcha-result"></div>
+            </div>
+        </div>
+
+        <!-- Success Message -->
+        <div id="success-message" class="success-card hidden">
+            <div class="success-icon">🎉</div>
+            <h2>Welcome to the Crew!</h2>
+            <p>You've successfully joined the Straw Hat Pirates!</p>
+            <p class="success-details" id="success-details"></p>
+            <button class="reset-btn" onclick="location.reload()">Register Another Crew Member</button>
+        </div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <span class="float-item" style="--delay: 0s; --duration: 15s;">⚓</span>
+        <span class="float-item" style="--delay: 3s; --duration: 20s;">🏴‍☠️</span>
+        <span class="float-item" style="--delay: 6s; --duration: 18s;">💀</span>
+        <span class="float-item" style="--delay: 9s; --duration: 22s;">🍖</span>
+        <span class="float-item" style="--delay: 12s; --duration: 16s;">⛵</span>
+    </div>
+
+    <!-- Video Overlay for Wrong Answer -->
+    <div id="video-overlay" class="video-overlay">
+        <video id="luffy-video" class="luffy-video" preload="auto">
+            <source src="luffy kick edit.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <button id="skip-video" class="skip-video-btn">Skip ⏭️</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

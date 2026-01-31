@@ -1,0 +1,6 @@
+fake1: https://cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.8/222748/flat.jpg
+fake2: https://pbs.twimg.com/media/GxZ9sOOWwAAzfjw.jpg
+fake3: https://a.storyblok.com/f/178900/1920x1080/8e5134e8e5/fatestrangefake_hero.png
+fake4: https://w0.peakpx.com/wallpaper/66/713/HD-wallpaper-fate-strange-fake-enkidu-lancer-art-portrait-japanese-manga-characters.jpg
+fake5: https://i0.wp.com/finalweapon.net/wp-content/uploads/2025/03/Fate-strange-fake-AnimeJapan-2025.webp?fit=1920%2C1080&ssl=1
+fake6: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiEfuBjmp-wRXGJcnZTJHYWp8OSL4JqWpJUw&s
